@@ -1,0 +1,156 @@
+.cart-page{
+padding:60px 0;
+background:#ffffff;
+}
+
+.cart-wrapper{
+display:grid;
+grid-template-columns:2fr 1fr;
+gap:40px;
+}
+
+.cart-items{
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+.cart-item{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#fff;
+padding:20px;
+border-radius:16px;
+box-shadow:0 6px 18px rgba(0,0,0,0.08);
+}
+
+.cart-product{
+display:flex;
+align-items:center;
+gap:20px;
+max-width:450px;
+}
+
+.cart-image{
+width:110px;
+height:110px;
+object-fit:cover;
+border-radius:12px;
+}
+
+.cart-title{
+font-size:18px;
+margin-bottom:6px;
+}
+
+.cart-brand{
+color:#777;
+font-size:14px;
+}
+
+.preorder-date{
+color:#ff9800;
+font-size:13px;
+margin-top:4px;
+}
+
+.cart-controls{
+display:flex;
+align-items:center;
+gap:20px;
+}
+
+.cart-quantity{
+display:flex;
+align-items:center;
+border:1px solid #ddd;
+border-radius:6px;
+overflow:hidden;
+}
+
+.cart-quantity button{
+width:32px;
+height:32px;
+border:none;
+background:#f3f3f3;
+cursor:pointer;
+font-size:16px;
+}
+
+.cart-quantity input{
+width:40px;
+text-align:center;
+border:none;
+}
+
+.cart-price{
+font-size:18px;
+font-weight:600;
+min-width:90px;
+}
+
+.cart-remove{
+background:none;
+border:none;
+font-size:20px;
+cursor:pointer;
+color:#555;
+}
+
+.cart-remove:hover{
+color:red;
+}
+
+.cart-summary{
+background:#fff;
+padding:25px;
+border-radius:16px;
+box-shadow:0 6px 18px rgba(0,0,0,0.08);
+height:fit-content;
+}
+
+.summary-row{
+display:flex;
+justify-content:space-between;
+margin-bottom:12px;
+}
+
+.summary-total{
+display:flex;
+justify-content:space-between;
+border-top:1px solid #eee;
+padding-top:15px;
+font-size:18px;
+font-weight:700;
+margin-top:10px;
+}
+
+.btn-checkout {
+    display:block;
+    margin-top:20px;
+    text-align:center;
+    background:#127FB2;
+    color:white;
+    padding:14px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn-checkout:hover {
+    background:#06587f;
+}
+
+.btn-checkout:disabled {
+    background: #eee;
+    color: #999;
+    cursor: not-allowed;
+    border: 1px solid #ddd;
+}
+
+/* УБИРАЕМ HOVER */
+.btn-checkout:disabled:hover {
+    background: #ccc;
+}

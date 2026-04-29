@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /index.php
+Allow: /about_us.php
+Allow: /catalog.php
+Allow: /product.php
+Disallow: /account.php
+Disallow: /cart.php
+Allow: /*.css$
+Allow: /*.js$
+Sitemap: https://uwumusic.vercel.app/sitemap.xml

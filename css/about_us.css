@@ -1,0 +1,171 @@
+.about-hero {
+    padding: 100px 0;
+    background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55));
+    color: #fff;
+    text-align: center;
+}
+
+.about-hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.about-hero p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+.about-flex {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.about-section {
+    margin-top: 70px;
+}
+
+.about-image img {
+    width: 100%;
+}
+
+.about-text {
+    width: 40%;
+}
+
+.light-bg {
+    background: #f7f7f7;
+    padding: 80px 0;
+}
+
+.reverse {
+    flex-direction: row-reverse;
+}
+
+.trusted {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.trusted-logos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    margin-top: 40px;
+    align-items: center;
+}
+
+.trusted-logos img {
+    width: 100%;
+    height: 80px;
+    object-fit: contain;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.review-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+}
+
+.map {
+    padding: 80px 0;
+}
+
+@media (max-width: 1024px) {
+
+  .about-hero {
+    padding: 80px 0;
+  }
+
+  .about-hero h1 {
+    font-size: 34px;
+  }
+
+  .about-flex {
+    gap: 40px;
+  }
+
+  .about-text {
+    width: 50%;
+  }
+
+  .reviews-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .about-hero {
+    padding: 60px 0;
+  }
+
+  .about-hero h1 {
+    font-size: 28px;
+  }
+
+  .about-hero p {
+    font-size: 16px;
+  }
+
+  .about-flex {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .reverse {
+    flex-direction: column;
+  }
+
+  .about-text {
+    width: 100%;
+    text-align: center;
+  }
+
+  .about-section {
+    margin-top: 50px;
+  }
+
+  .light-bg {
+    padding: 60px 0;
+  }
+
+  .reviews-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .trusted-logos {
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .about-hero h1 {
+    font-size: 22px;
+  }
+
+  .about-hero p {
+    font-size: 14px;
+  }
+
+  .review-card {
+    padding: 18px;
+  }
+
+  .map iframe {
+    height: 250px;
+  }
+
+}
